@@ -1,0 +1,15 @@
+:root {
+  --background: #081321;
+  --foreground: #f6f8fc;
+  --surface: #0f2237;
+  --elevated: #132a44;
+  --border: rgba(156, 176, 202, 0.18);
+  --accent: #215fb3;
+  --accent-foreground: #eff4ff;
+  --muted: #10253d;
+  --muted-foreground: #aec0d7;
+  --danger: #b54141;
+  --warning: #d89b27;
+  --success: #1d8f6f;
+}
+

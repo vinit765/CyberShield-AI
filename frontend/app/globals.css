@@ -1,0 +1,58 @@
+@import "../styles/theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(33, 95, 179, 0.16), transparent 30%),
+    linear-gradient(180deg, #081321 0%, #0a1625 45%, #09111c 100%);
+  color: var(--foreground);
+  font-family: "Bahnschrift", "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.grid-panel {
+  background: linear-gradient(180deg, rgba(19, 42, 68, 0.95), rgba(10, 24, 40, 0.98));
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(3, 9, 20, 0.34);
+}
+
+.status-dot {
+  position: relative;
+}
+
+.status-dot::before {
+  background: currentColor;
+  border-radius: 9999px;
+  content: "";
+  display: inline-block;
+  height: 0.5rem;
+  margin-right: 0.5rem;
+  width: 0.5rem;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(174, 192, 215, 0.25);
+  border-radius: 999px;
+}
+

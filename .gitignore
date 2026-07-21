@@ -1,0 +1,101 @@
+# ==========================================
+# Environment & Secrets (Crucial for Security)
+# ==========================================
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+*.log
+
+# ==========================================
+# Node & Next.js Build Output
+# ==========================================
+node_modules/
+.next/
+out/
+build/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# ==========================================
+# AI Models, Embeddings & Heavy Files
+# ==========================================
+*.bin
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pkl
+*.pickle
+*.safetensors
+models/
+vector_db/
+chroma_db/
+faiss_index/
+*.index
+
+# ==========================================
+# Databases & Storage
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+backend/database/*.db
+!backend/database/.gitkeep
+
+# ==========================================
+# User Uploads & Media
+# ==========================================
+backend/uploads/*
+!backend/uploads/.gitkeep
+tmp/
+temp/
+
+# ==========================================
+# OS & Editor Settings
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# Local Ollama & Heavy LLM Model Weights
+# ==========================================
+# Local model format files (GGUF, GGML, Safetensors, etc.)
+*.gguf
+*.ggml
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Ollama local model storage & weight folders
+.ollama/
+ollama_models/
+models/
+weights/
+checkpoints/
+
+# Ollama storage subdirectories (if pointed inside project)
+blobs/
+manifests/
+
+# Ignore custom Modelfiles containing local machine paths
+Modelfile
+!Modelfile.example

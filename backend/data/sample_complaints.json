@@ -1,0 +1,32 @@
+[
+  {
+    "citizen_name": "Amit Shah",
+    "complaint_text": "Received a bank KYC update SMS with a link. After entering account details and OTP, Rs. 48,000 was debited.",
+    "suspicious_url": "http://secure-kyc-update-bank.top/verify",
+    "fraud_amount": 48000,
+    "incident_type": "KYC Update Fraud",
+    "assigned_officer": "Inspector N. Patel",
+    "status": "Open",
+    "location": "Ahmedabad"
+  },
+  {
+    "citizen_name": "Priya Desai",
+    "complaint_text": "Fake courier support called and asked for OTP for address verification. Wallet balance was transferred.",
+    "suspicious_url": "",
+    "fraud_amount": 9200,
+    "incident_type": "OTP Misuse",
+    "assigned_officer": "Operator S. Khan",
+    "status": "Under Review",
+    "location": "Surat"
+  },
+  {
+    "citizen_name": "Harsh Vyas",
+    "complaint_text": "Joined an investment WhatsApp group promising sure-shot returns. Sent Rs. 1,85,000 in multiple bank transfers.",
+    "suspicious_url": "https://wealthprime-profit.xyz/login",
+    "fraud_amount": 185000,
+    "incident_type": "Investment Scam",
+    "assigned_officer": "Analyst J. Trivedi",
+    "status": "High Priority",
+    "location": "Vadodara"
+  }
+]
